@@ -1,0 +1,47 @@
+{
+  "N": "1326384929",
+  "best_collision": {
+    "gcd_minus": "1",
+    "gcd_plus": "1326384929",
+    "height_bits": 42,
+    "s": "46128931455",
+    "trial": 36,
+    "w": [
+      "2212536427781",
+      "-27677358873",
+      "-36903145164",
+      "0",
+      "2203310641490",
+      "46128931455",
+      "46128931455",
+      "9225786291",
+      "46128931455"
+    ]
+  },
+  "bits": 32,
+  "counts": {
+    "other_gcd": 269,
+    "proper_minus_gcd": 0,
+    "proper_plus_gcd": 0,
+    "same_N_root": 0,
+    "skipped": 31,
+    "tested_nonzero_congruences": 269
+  },
+  "degree": 8,
+  "factor_p": "35923",
+  "factor_q": "36923",
+  "interpretation": "Each tested vector satisfies L(u)-L(v)=N*s^2 exactly. Proper gcd counts would factor the toy semiprime; none occurred in this sample.",
+  "k": 1,
+  "m": 13,
+  "median_height_bits": 53,
+  "min_height_bits": 42,
+  "schema": "rational-cone-collisions-v1",
+  "support_dimension": 4,
+  "support_indices": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "trials": 300
+}

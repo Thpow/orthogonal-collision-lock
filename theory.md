@@ -32,3 +32,33 @@ Exact equal-value collisions eliminate birthday search but do not suffice for fa
 - orthogonal-orbit arithmetic that creates many cheap near-neighbors rather than exact collisions.
 
 This is a mechanism-level negative result, not a universal impossibility theorem and not a cryptographic break.
+
+
+## Rational-cone near-collisions
+
+Exact orthogonal collisions are not the only algebraic construction.  Let
+
+\[
+Q(u,v,s)=L(u)-L(v)-Ns^2.
+\]
+
+Every diagonal point `(a,a,0)` is isotropic.  For a direction `z` with
+`Q(z) != 0`, the second-intersection formula
+
+\[
+\lambda=-\frac{2B_Q((a,a,0),z)}{Q(z)}
+\]
+
+gives another rational point, and denominator clearing produces exact integer
+congruences `L(u)-L(v)=Ns^2`.  This uses only rational arithmetic and no
+factorization of `N`.
+
+`probe_rational_cone_collisions.py` generated 269 such unlocked congruences in
+300 toy trials.  None produced a proper gcd in that sample; see
+`rational-cone-evidence.json`.  Thus the construction evades the exact
+orthogonal lock but does not yet solve the hidden root-divisibility problem.
+
+Important audit note: PARI/Denis Simon `qfsolve` should not be used as
+evidence for this mechanism when the augmented determinant contains `N`,
+because that solver factors `abs(det(G))` internally.  A credible solver must
+be factorization-free or must use a determinant coprime to `N`.
