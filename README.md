@@ -45,6 +45,7 @@ The construction is independently interesting because it replaces birthday searc
 - `theory.md` — derivation, finite evidence, lock statement, and open problems.
 - `probe_orthogonal_collision_lock.py` — standalone exact rational-arithmetic probe.
 - `probe_rational_cone_collisions.py` — factorization-free rational-cone parametrization producing nonzero congruences.
+- `probe_iterated_rational_cone.py` — finite test that iterating cone intersections remains root-locked.
 - `rational-cone-evidence.json` — finite output for the near-collision probe.
 - `evidence.json` — recorded finite output.
 

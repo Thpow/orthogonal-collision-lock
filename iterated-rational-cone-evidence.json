@@ -1,0 +1,24 @@
+{
+  "N": "1326384929",
+  "base_height_bits": 42,
+  "counts": {
+    "opposite_root": 0,
+    "other": 0,
+    "proper": 0,
+    "same_root": 300,
+    "skipped": 0
+  },
+  "first_stage_counts": {
+    "other_gcd": 73,
+    "proper_minus_gcd": 0,
+    "proper_plus_gcd": 0,
+    "same_N_root": 0,
+    "skipped": 7,
+    "tested_nonzero_congruences": 73
+  },
+  "interpretation": "Second-intersection iteration about a first-stage collision produced only globally same-root congruences in this sample.",
+  "median_height_bits": 93,
+  "min_height_bits": 82,
+  "schema": "iterated-rational-cone-v1",
+  "trials": 300
+}

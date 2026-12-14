@@ -64,3 +64,17 @@ Important audit note: PARI/Denis Simon `qfsolve` should not be used as
 evidence for this mechanism when the augmented determinant contains `N`,
 because that solver factors `abs(det(G))` internally.  A credible solver must
 be factorization-free or must use a determinant coprime to `N`.
+
+## Iteration does not escape the lock
+
+There is a simple modular explanation for the first-stage opposite lock.  If
+`L(x) = m ell(x)^2` modulo a prime divisor `r` of `N`, then for direction
+roots `U,V` and diagonal base root `a`, the second-intersection parameter is
+congruent to `-2a/(U+V)` modulo `r`.  Hence the sum of the generated roots
+is `2a + lambda(U+V) = 0` modulo every such prime.
+
+Iterating the construction does not help.  Using a first-stage collision as
+the new base point produced 300/300 globally same-root congruences in the
+local experiment.  Mixed root data therefore appear to require a seed or
+mechanism outside the rational congruence/orthogonal orbit, or controlled bad
+reduction.
