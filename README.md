@@ -34,7 +34,7 @@ The exact probe in `probe_orthogonal_collision_lock.py` generated 500 rational-r
 - 170 globally opposite root sheets;
 - 0 CRT-mixed sheets.
 
-The data are recorded in `evidence.json`. This supports the spinor/root-lock obstruction described in `theory.md`: under regular good reduction, exact orthogonal collisions do not mix local root signs independently. A useful factor congruence would need controlled bad reduction, a near-collision mechanism, or a departure from the regular orthogonal orbit. A separate rational-cone construction generates nonzero congruences without factorization; see `theory.md`.
+The data are recorded in `evidence.json`. This supports the spinor/root-lock obstruction described in `theory.md`: under regular good reduction, exact orthogonal collisions do not mix local root signs independently. A useful factor congruence would need controlled bad reduction, a near-collision mechanism, or a departure from the regular orthogonal orbit. A separate rational-cone construction generates nonzero but still root-locked congruences without factorization; see `theory.md`.
 
 ## Why publish a negative result?
 

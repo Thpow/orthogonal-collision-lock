@@ -53,10 +53,12 @@ gives another rational point, and denominator clearing produces exact integer
 congruences `L(u)-L(v)=Ns^2`.  This uses only rational arithmetic and no
 factorization of `N`.
 
-`probe_rational_cone_collisions.py` generated 269 such unlocked congruences in
-300 toy trials.  None produced a proper gcd in that sample; see
-`rational-cone-evidence.json`.  Thus the construction evades the exact
-orthogonal lock but does not yet solve the hidden root-divisibility problem.
+`probe_rational_cone_collisions.py` generated 269 such nonzero congruences in
+300 toy trials.  After correcting the root classification, all 269 were
+globally opposite-root: none produced a proper or mixed gcd; see
+`rational-cone-evidence.json`.  Thus the construction leaves exact integer
+equality but remains in the same spinor/root-locked regime.  It is a sharper
+negative result, not an escape.
 
 Important audit note: PARI/Denis Simon `qfsolve` should not be used as
 evidence for this mechanism when the augmented determinant contains `N`,

@@ -20,10 +20,11 @@
   },
   "bits": 32,
   "counts": {
-    "other_gcd": 269,
+    "opposite_root": 269,
+    "other_gcd": 0,
     "proper_minus_gcd": 0,
     "proper_plus_gcd": 0,
-    "same_N_root": 0,
+    "same_root": 0,
     "skipped": 31,
     "tested_nonzero_congruences": 269
   },
